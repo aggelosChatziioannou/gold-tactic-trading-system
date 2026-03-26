@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+screenshots/*.png
+data/portfolio.json
+data/trade_history.json
+data/news_feed.json
+data/opportunities.json
+charts_meta.json
+last_update.txt
+msg_*.py

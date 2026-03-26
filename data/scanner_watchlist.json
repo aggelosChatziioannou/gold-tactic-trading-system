@@ -1,0 +1,65 @@
+{
+  "scan_timestamp": "2026-03-26 19:15",
+  "scan_type": "afternoon",
+  "next_scan": "2026-03-27 08:00",
+  "core_assets": ["XAUUSD", "NAS100", "EURUSD"],
+  "watch_assets": [
+    {
+      "symbol": "XAUUSD",
+      "direction": "LONG",
+      "reason": "Χρυσός σε oversold RSI ~33 μετά από crash από $5,500 σε $4,383. Τεστάρει κρίσιμο support zone 4,373-4,405. Η Ιράν απάντησε αρνητικά στην πρόταση ειρήνης των ΗΠΑ — αν αποτύχουν οι διαπραγματεύσεις, το gold θα εκτιναχθεί. Hammer pattern στο 4H κοντά στο support. OECD προειδοποιεί ότι ο πόλεμος εξαλείφει την ανάπτυξη, ενισχύει τον πληθωρισμό — bullish για gold ως safe haven.",
+      "key_levels": {"support": 4373, "resistance": 4505, "entry_trigger": 4440},
+      "stop_loss": 4310,
+      "take_profit_1": 4505,
+      "take_profit_2": 4600,
+      "news_watch": "Εξελίξεις ειρήνης ΗΠΑ-Ιράν, τιμή πετρελαίου Brent ($108), δηλώσεις OECD/ECB για πληθωρισμό",
+      "risk": "MEDIUM-HIGH",
+      "analyst_instructions": "Παρακολούθησε το 4H chart. Entry ΜΟΝΟ αν η τιμή σπάσει πάνω από 4,440 με volume. Αν πέσει κάτω από 4,373, ΑΠΟΦΥΓΗ — next support στο 4,310. Πρόσεξε ειδήσεις για Iran ceasefire — αν ανακοινωθεί εκεχειρία, gold θα πέσει ακόμα. Αν αποτύχουν τα talks, gold πάει 4,600+. ΚΡΙΣΙΜΟ: Μην μπεις χωρίς confirmation candle πάνω από 4,440."
+    },
+    {
+      "symbol": "MSFT",
+      "direction": "LONG",
+      "reason": "RSI στο 28 — εξαιρετικά oversold! Η μετοχή έχασε πάνω από 25% από τα υψηλά ($500+). Τιμή $369.96 κοντά στο κρίσιμο support $360. Morgan Stanley buy rating με target $650. Λάνσαρε Microsoft 365 Copilot Wave 3 σήμερα. Oversold signals σε πολλαπλούς δείκτες (RSI, Stoch RSI, CCI, BBP). Ακόμα και σε bear market, bounce από τέτοιο oversold level πιθανό.",
+      "key_levels": {"support": 360, "resistance": 391, "entry_trigger": 375},
+      "stop_loss": 359,
+      "take_profit_1": 385,
+      "take_profit_2": 395,
+      "news_watch": "AI/Copilot Wave 3 εξελίξεις, Iran peace talks (risk-on boost), analyst upgrades",
+      "risk": "MEDIUM",
+      "analyst_instructions": "COUNTER-TREND trade — ψάξε confirmation. Entry αν σπάσει $375 με αυξημένο volume στο 5min. ΚΡΙΣΙΜΟ: αν πέσει κάτω από $360, ABORT — θα πάει $340. Target είναι scalp/swing: TP1 $385 (γρήγορο take profit), TP2 $395 (EMA bounce). Αυτό είναι dead cat bounce setup, ΟΧΙ trend reversal. Πάρε profits γρήγορα."
+    },
+    {
+      "symbol": "INTC",
+      "direction": "LONG",
+      "reason": "Η ΜΟΝΗ bullish μετοχή σε ΟΛΑ τα 17 assets! Daily RSI 58, πάνω από EMA50, clear uptrend από $30 σε $45. Xeon 6 CPUs επιλέχθηκαν για Nvidia DGX Rubin — τεράστιο catalyst. Σήμερα pullback στο $44.80 (ΕΜΑ50 support) μετά χθεσινό +10% rally. Ο μόνος semi με θετικό momentum σε αρνητική αγορά.",
+      "key_levels": {"support": 43.5, "resistance": 47.5, "entry_trigger": 45.5},
+      "stop_loss": 42.5,
+      "take_profit_1": 47.5,
+      "take_profit_2": 50,
+      "news_watch": "Iran peace talks, AI server demand, Nvidia-Intel partnership, semiconductor sector rotation",
+      "risk": "MEDIUM",
+      "analyst_instructions": "Σήμερα pullback -5% από χθεσινό +10% rally. Ψάξε BOUNCE από EMA50 zone ($44-44.50). Entry αν ξαναπάει πάνω από $45.50 με volume. Αν πέσει κάτω $43.50, ΜΗΝ μπεις — σημαίνει χθεσινό rally ήταν fake. TREND CONTINUATION play. Πρόσεξε sector rotation — αν semis αδυνατίσουν, abort."
+    }
+  ],
+  "skip_assets": [
+    {"symbol": "NAS100", "reason": "Broad tech rotation, RSI 44, no clear edge"},
+    {"symbol": "AAPL", "reason": "Flat RSI 47, choppy, no setup"},
+    {"symbol": "TSLA", "reason": "Strong downtrend RSI 37, no reversal signs"},
+    {"symbol": "NVDA", "reason": "Range-bound RSI 45, no trigger"},
+    {"symbol": "AMZN", "reason": "Downtrend RSI 42, below EMA, no catalyst"},
+    {"symbol": "GOOGL", "reason": "Downtrend RSI 40, follows tech rotation"},
+    {"symbol": "AMD", "reason": "Flat at EMA RSI 43, no clear direction"},
+    {"symbol": "COIN", "reason": "Severe downtrend RSI 38, follows crypto"},
+    {"symbol": "PLTR", "reason": "Below EMA RSI 43, αδύναμο momentum"},
+    {"symbol": "ETH", "reason": "Follows BTC lower, RSI 38, no independent catalyst"},
+    {"symbol": "SOL", "reason": "Follows BTC, RSI 42, Alpenglow δεν αρκεί"}
+  ],
+  "maybe_assets": [
+    {"symbol": "BTC", "reason": "RSI 38, τεστάρει κρίσιμο $69K. Fear & Greed extreme fear 46 μέρες. Χρειάζεται hold $68K + volume confirmation. Αν σπάσει $68K πάει $65K."},
+    {"symbol": "META", "reason": "RSI 38, selloff $700→$553, AI cost concerns. Still Strong Buy $838 target. 5min δείχνει continued selling, δεν έχει stabilize."},
+    {"symbol": "EURUSD", "reason": "RSI 43, support 1.1538. Iran war πιέζει EUR μέσω energy shock. ECB warns financial stress. Χρειάζεται break 1.1600."}
+  ],
+  "sector_rotation": "Energy (XLE +25% YTD), Materials, Industrials, Consumer Staples ΗΓΟΥΝΤΑΙ. Tech, Comms, Consumer Cyclicals ΚΑΘΥΣΤΕΡΟΥΝ. Μαζική στροφή 'Silicon to Steel'. Utilities ελκυστικές (AI data center demand).",
+  "unusual_activity": "TERN: 45K calls 160x avg vol — mostly sell. ABR: 13.7K puts 23x avg. IWM unusual surge. EQNR +77.5% τρίμηνο (oil). Energy dominates options flow.",
+  "market_summary": "S&P 500 -1% σήμερα. Πόλεμος ΗΠΑ-Ιράν κυριαρχεί — Ιράν απέρριψε πρόταση ειρήνης, Brent +6% στα $108. OECD: πόλεμος εξαλείφει growth upgrades. Μαζική sector rotation tech→energy/industrials. Crypto extreme fear. Binary: ειρήνη=rally, κλιμάκωση=selloff."
+}
