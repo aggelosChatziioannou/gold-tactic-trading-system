@@ -35,30 +35,46 @@ OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 FINNHUB_API_KEY = "d6vako1r01qiiutb412gd6vako1r01qiiutb4130"
 
 ASSETS = {
-    # ---- Core TJR Assets ----
-    "XAUUSD": {
-        "yf_symbol": "GC=F",
-        "finnhub_symbol": "GC=F",
-        "display_name": "XAUUSD (Gold)",
-        "is_forex": False,
-        "adr_typical": 40.0,
-        "price_fmt": ",.2f",
-    },
-    "NAS100": {
-        "yf_symbol": "NQ=F",
-        "finnhub_symbol": "NQ=F",
-        "display_name": "NAS100 (Nasdaq)",
-        "is_forex": False,
-        "adr_typical": 350.0,
-        "price_fmt": ",.2f",
-    },
+    # ---- Core 5 Assets (backtested) ----
     "EURUSD": {
         "yf_symbol": "EURUSD=X",
-        "finnhub_symbol": "EUR/USD",
         "display_name": "EURUSD",
         "is_forex": True,
         "adr_typical": 0.0080,
         "price_fmt": ".4f",
+        "strategy": "TJR",       # +23.8% backtest
+    },
+    "GBPUSD": {
+        "yf_symbol": "GBPUSD=X",
+        "display_name": "GBPUSD",
+        "is_forex": True,
+        "adr_typical": 0.010,
+        "price_fmt": ".4f",
+        "strategy": "TJR",       # +21.5% backtest
+    },
+    "NAS100": {
+        "yf_symbol": "NQ=F",
+        "display_name": "NAS100 (Nasdaq)",
+        "is_forex": False,
+        "adr_typical": 350.0,
+        "price_fmt": ",.2f",
+        "strategy": "IBB",       # +13.7% backtest, 60.5% WR
+    },
+    "SOL": {
+        "yf_symbol": "SOL-USD",
+        "display_name": "SOL (Solana)",
+        "is_forex": False,
+        "adr_typical": 8.0,
+        "price_fmt": ",.2f",
+        "strategy": "TJR",       # +8.4% backtest, 71% CT WR
+    },
+    "BTC": {
+        "yf_symbol": "BTC-USD",
+        "display_name": "BTC (Bitcoin)",
+        "is_forex": False,
+        "adr_typical": 2000,
+        "price_fmt": ",.0f",
+        "strategy": "TJR",       # +6.4% backtest, 58.3% WR
     },
 }
 

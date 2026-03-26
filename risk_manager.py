@@ -20,7 +20,7 @@ import sys
 from datetime import datetime
 from pathlib import Path
 
-DATA_DIR = Path(__file__).parent / "data"
+DATA_DIR = Path(__file__).parent
 PORTFOLIO_FILE = DATA_DIR / "portfolio.json"
 HISTORY_FILE = DATA_DIR / "trade_history.json"
 
@@ -51,26 +51,49 @@ DEFAULT_PORTFOLIO = {
 # Approximate pip values in EUR (for 1 standard lot)
 # These are approximations — in reality depend on lot size and broker
 ASSET_CONFIG = {
-    "XAUUSD": {
-        "pip_value_per_lot": 10.0,    # $10 per pip (0.01) per lot
+    # ---- Core 5 Assets ----
+    "EURUSD": {
+        "pip_value_per_lot": 10.0,
         "min_lot": 0.01,
-        "pip_size": 0.10,             # 1 pip = $0.10 for gold
-        "contract_size": 100,         # 100 oz per lot
-        "margin_per_lot": 2000,       # Approximate margin per lot in EUR
+        "pip_size": 0.0001,
+        "contract_size": 100000,
+        "margin_per_lot": 330,
+    },
+    "GBPUSD": {
+        "pip_value_per_lot": 10.0,
+        "min_lot": 0.01,
+        "pip_size": 0.0001,
+        "contract_size": 100000,
+        "margin_per_lot": 400,
     },
     "NAS100": {
-        "pip_value_per_lot": 1.0,     # $1 per point per lot
+        "pip_value_per_lot": 1.0,
         "min_lot": 0.1,
         "pip_size": 1.0,
         "contract_size": 1,
         "margin_per_lot": 500,
     },
-    "EURUSD": {
-        "pip_value_per_lot": 10.0,    # $10 per pip per lot
+    "SOL": {
+        "pip_value_per_lot": 1.0,
+        "min_lot": 1.0,
+        "pip_size": 0.01,
+        "contract_size": 1,
+        "margin_per_lot": 50,
+    },
+    "BTC": {
+        "pip_value_per_lot": 1.0,
+        "min_lot": 0.001,
+        "pip_size": 1.0,
+        "contract_size": 1,
+        "margin_per_lot": 3000,
+    },
+    # ---- Scanner extras (stocks etc) ----
+    "XAUUSD": {
+        "pip_value_per_lot": 10.0,
         "min_lot": 0.01,
-        "pip_size": 0.0001,
-        "contract_size": 100000,
-        "margin_per_lot": 330,
+        "pip_size": 0.10,
+        "contract_size": 100,
+        "margin_per_lot": 2000,
     },
 }
 
